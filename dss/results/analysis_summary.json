@@ -1,0 +1,19 @@
+{
+  "circuit_name": "osm2dss",
+  "num_buses": 1724,
+  "num_nodes": 3154,
+  "num_lines": 1718,
+  "num_loads": 1004,
+  "total_load_kw": 7072.5,
+  "total_load_kvar": 2324.800000000046,
+  "line_losses_kw": 42.60126864146269,
+  "line_losses_kvar": 14.339638441312992,
+  "loss_percentage": 0.6023509175180303,
+  "min_voltage_pu": 0.9928789623307669,
+  "max_voltage_pu": 7148.289537424403,
+  "avg_voltage_pu": 3023.235105238763,
+  "avg_line_loading_pct": 10.880594567059767,
+  "max_line_loading_pct": 336.80809861890486,
+  "num_overloaded_lines": 15,
+  "num_voltage_violations": 1723
+}

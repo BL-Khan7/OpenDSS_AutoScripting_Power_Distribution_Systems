@@ -1,0 +1,19 @@
+{
+  "simulation_name": "osm2dss",
+  "timestamp": "2025-11-09T15:13:25.619055",
+  "total_buildings": 1004,
+  "total_transformers": 5,
+  "total_lines": 1718,
+  "total_load_kw": 7072.5,
+  "total_load_kvar": 2324.800000000046,
+  "total_losses_kw": 42.60126864146269,
+  "loss_percentage": 0.6023509175180303,
+  "min_voltage_pu": 0.9928789623307669,
+  "max_voltage_pu": 7148.289537424403,
+  "avg_voltage_pu": 3023.235105238763,
+  "voltage_violations": 1723,
+  "substation_name": "Medium Distribution Substation",
+  "substation_capacity_mva": 20.0,
+  "substation_load_factor_percent": 35.3625,
+  "solution_converged": true
+}
